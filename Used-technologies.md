@@ -4,6 +4,6 @@ THis project powered with
 
 <img src="http://amueller.github.io/img/scikit-learn-logo.png" width="300" height="180" />
 
-<img src="https://www.unixstickers.com/image/cache/data/stickers/flask/Flask-text.sh-600x600.png" width="300" height="230" />
+<img src="https://www.unixstickers.com/image/cache/data/stickers/flask/Flask-text.sh-600x600.png" width="300" height="250" />
 
 <img src="http://bilalisler.net/wp-content/uploads/python-logo-master-v3-trans-1024x345.png" width="380" height="200" />
