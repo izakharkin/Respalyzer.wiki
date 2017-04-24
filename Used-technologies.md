@@ -6,4 +6,4 @@ THis project powered with
 
 <img src="https://www.unixstickers.com/image/cache/data/stickers/flask/Flask-text.sh-600x600.png" width="300" height="230" />
 
-<img src="http://bilalisler.net/wp-content/uploads/python-logo-master-v3-trans-1024x345.png" width="400" height="200" />
+<img src="http://bilalisler.net/wp-content/uploads/python-logo-master-v3-trans-1024x345.png" width="380" height="200" />
