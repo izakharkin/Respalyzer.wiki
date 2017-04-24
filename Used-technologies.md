@@ -1,4 +1,4 @@
-THis project powered with
+This project powered with
 
 <img src="https://s3.amazonaws.com/poly-screenshots.angel.co/Project/5d/343417/1d4840c4673956a8dbc0a6162f71ee2e-original.png" width="300" height="150" />
 
