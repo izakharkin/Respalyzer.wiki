@@ -7,3 +7,5 @@
 <img src="https://www.unixstickers.com/image/cache/data/stickers/flask/Flask-text.sh-600x600.png" width="300" height="250" />
 
 <img src="http://bilalisler.net/wp-content/uploads/python-logo-master-v3-trans-1024x345.png" width="380" height="200" />
+
+<img src="https://im0-tub-ru.yandex.net/i?id=78c3af6dd1af400a9c273a243df55b31&n=33&h=215&w=430" width="380" height="200" />
