@@ -1,1 +1,1 @@
-Welcome to the Respalizer wiki!
+Welcome to the Respalyzer wiki!
