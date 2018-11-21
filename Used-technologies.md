@@ -4,4 +4,4 @@
 
 <img src="http://amueller.github.io/img/scikit-learn-logo.png" width="300" height="180" />
 
-<img src="http://zewaren.net/site/sites/default/files/imagepicker/1/FlaskLogo.png" width="300" height="250" />
+<img src="http://zewaren.net/site/sites/default/files/imagepicker/1/FlaskLogo.png" width="350" height="200" />
